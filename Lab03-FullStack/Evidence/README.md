@@ -1,0 +1,1 @@
+Save genuine screenshots from your own Lab 03 setup and tests here. Suggested filenames and what each should show are listed in SETUP_GUIDE.md. Never include passwords, tokens, or unredacted .env contents.
