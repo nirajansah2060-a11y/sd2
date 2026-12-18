@@ -1,0 +1,13 @@
+{
+  "name": "lab05-scenario-illustrative-example",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Illustrative Movie List Management example for SD2 Lab 5",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
