@@ -1,118 +1,139 @@
-# Lab 04 – Routing Requests: Practical Notes
+# Lab 4 – Routing Requests: Practical Notes
 
-**Student:** Nirajan Sah
+**Student:** Nirajan Sah  
+**University:** University of Roehampton  
+**Module:** Software Development 2 (SD2)  
+**Laboratory:** Lab 4 – Routing Requests
 
-## Before you start
-1. Open the official `node-web-app-scaffolding` project from Lab 03 in Visual Studio Code.
-2. Find and open `app/app.js`.
-3. Start the application using the command required by the Full Stack lab.
-4. Open `http://127.0.0.1:3000` and confirm the starter application responds before changing anything.
-5. Keep a copy of the original file so you can recover if needed.
+## 1. Introduction
 
-The examples below use Express-style route handlers. Add them to the existing application in the appropriate place, following the structure already present in the scaffold. Do not paste duplicate imports or create a second Express app.
+This document records the practical activities completed during the Routing Requests laboratory. The exercises focus on modifying an existing Node.js and Express application to handle fixed routes, dynamic routes and database requests.
 
-## 1. Homepage
-The lab asks you to change the homepage response so it displays your name. Find the existing `/` route in `app/app.js` and update its response to include:
+## 2. Before Starting
+
+1. Open the official `node-web-app-scaffolding` project used in Lab 3 in Visual Studio Code.
+2. Locate and open `app/app.js`.
+3. Start the application using the command specified in Lab 3.
+4. Open `http://127.0.0.1:3000` in a browser.
+5. Confirm that the original application responds before making changes.
+6. Keep a backup of the original application file.
+
+**Important:** Add the new route handlers to the existing Express application. Do not create a second Express application or duplicate imports.
+
+## 3. Homepage
+
+Locate the existing `/` route in `app/app.js`.
+
+Update its response to display the student name:
+
+**Nirajan Sah**
+
+Restart or refresh the application and check that the homepage displays the updated content.
+
+## 4. Fixed Route
+
+Create a fixed route using the following path:
 
 ```javascript
-res.send("Hello Nirajan Sah");
+/roehampton
 ```
 
-Use the existing route's callback and response method if the scaffold is structured differently.
+The route should return:
 
-Test: `http://127.0.0.1:3000/`
-
-## 2. Roehampton route
-Add a route for `/roehampton` that responds with the requested text:
-
-```javascript
-app.get("/roehampton", (req, res) => {
-  res.send("hello roehampton student");
-});
+```text
+hello roehampton student
 ```
 
-Test: `http://127.0.0.1:3000/roehampton`
+Open the route in a browser and check the response.
 
-## 3. Log the requested URL
-Inside the relevant request handler (or middleware, as directed by your lab sheet), add:
+## 5. Request Logging
+
+Use the following statement inside the appropriate request-handling middleware:
 
 ```javascript
 console.log(req.url);
 ```
 
-Restart or refresh the app as required, visit more than one route, and observe the terminal output.
+This displays incoming request URLs in the application terminal and helps identify which routes are being accessed.
 
-## 4. Dynamic hello route
-Add a route with an `id` parameter:
+## 6. Dynamic Routes
 
-```javascript
-app.get("/hello/:id", (req, res) => {
-  res.send(`Hello ${req.params.id}`);
-});
+Dynamic routes accept values directly from the URL.
+
+### 6.1 Hello Route
+
+```text
+/hello/:id
 ```
 
-Test with an example such as: `http://127.0.0.1:3000/hello/123`
+This route accepts a dynamic ID.
 
-## 5. User route
-Add a route with a `name` parameter:
+Example:
 
-```javascript
-app.get("/user/:name", (req, res) => {
-  res.send(`Hello ${req.params.name}`);
-});
+```text
+/hello/123
 ```
 
-Test with: `http://127.0.0.1:3000/user/Nirajan`
+### 6.2 User Route
 
-## 6. Student route
-Add a route with both `name` and `id` parameters:
-
-```javascript
-app.get("/student/:name/:id", (req, res) => {
-  res.send(`Student name: ${req.params.name}; Student ID: ${req.params.id}`);
-});
+```text
+/user/:name
 ```
 
-Test with an example such as: `http://127.0.0.1:3000/student/Nirajan/123`
+This route accepts a username.
 
-Use your own actual student ID if the lab requires it. Do not invent a student ID.
+Example:
 
-## 7. Database route – `/db_test/:id`
-The lab asks you to retrieve the matching database record using the ID in the URL and display the requested person's name in bold.
+```text
+/user/Nirajan
+```
 
-Important: the exact table name, column names, database library and query method must match the SQL file and `services/db.js` supplied in the official scaffold/lab. Those details are not specified in this notes file, so do not copy a guessed SQL query. Inspect the supplied schema and existing `/db_test` route first, then adapt the route using a parameterised query (not string concatenation).
+### 6.3 Student Route
 
-Expected behaviour:
-- Read the ID from `req.params.id`.
-- Query the supplied database for the matching record.
-- Handle database errors.
-- Handle the case where no matching record exists.
-- On success, return the person's name in bold HTML, using the real column returned by the supplied schema.
+```text
+/student/:name/:id
+```
 
-Test with an ID that actually exists in the supplied database.
+This route accepts both a student name and an ID.
 
-## Suggested evidence screenshots
-Save genuine screenshots in `Evidence/`:
-- `01-starter-homepage.png` – initial scaffold homepage before edits.
-- `02-personalised-homepage.png` – homepage showing your name.
-- `03-roehampton-route.png` – `/roehampton` response.
-- `04-request-url-terminal.png` – terminal showing logged request URLs.
-- `05-dynamic-hello-route.png` – `/hello/:id` route response.
-- `06-user-route.png` – `/user/:name` route response.
-- `07-student-route.png` – `/student/:name/:id` route response.
-- `08-database-route.png` – successful `/db_test/:id` response showing the matching name in bold.
+Example:
 
-Your assessment brief requires at least two screenshots per lab sheet. Follow any more specific evidence instructions in the classroom sheet. Never use example screenshots as evidence.
+```text
+/student/Nirajan/123
+```
 
-## Completion checklist
-- [ ] Opened the official scaffold's `app/app.js`.
-- [ ] Confirmed the starter homepage works.
-- [ ] Updated the homepage to show my name.
-- [ ] Added and tested `/roehampton`.
-- [ ] Logged request URLs and checked terminal output.
-- [ ] Added and tested `/hello/:id`.
-- [ ] Added and tested `/user/:name`.
-- [ ] Added and tested `/student/:name/:id`.
-- [ ] Inspected the supplied database schema.
-- [ ] Added and tested `/db_test/:id` using the actual schema.
-- [ ] Saved genuine screenshots.
+The values can be accessed using `req.params`.
+
+## 7. Database Route
+
+The database exercise uses the following route pattern:
+
+```text
+/db_test/:id
+```
+
+The route should retrieve the matching record from the database and display the person's name in bold.
+
+The implementation must use the database connection and table structure supplied in the official scaffold. The correct SQL query should be based on the actual database schema rather than assumed table or column names.
+
+## 8. Testing
+
+Test the routes using a web browser.
+
+| Route | Testing purpose |
+|---|---|
+| `/` | Check the personalised homepage |
+| `/roehampton` | Check the fixed response |
+| `/hello/123` | Check the dynamic ID |
+| `/user/Nirajan` | Check the dynamic username |
+| `/student/Nirajan/123` | Check the name and ID parameters |
+| `/db_test/123` | Check database record retrieval |
+
+The example values should be replaced with appropriate values from the supplied laboratory data where necessary.
+
+## 9. Evidence
+
+The following screenshots are used to document the practical activities:
+
+- `Lab04_01_Personalised_Homepage.png`
+- `Lab04_02_Roehampton_Route
