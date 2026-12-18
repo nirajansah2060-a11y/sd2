@@ -1,26 +1,41 @@
-# Lab 02 – HTML Basics
+# Lab 2 – HTML Basics
 
-**Student:** Nirajan Sah  
-**Module:** Software Development 2 (SD2)  
-**University:** University of Roehampton
+## 1. Introduction
 
-## Purpose
-This folder contains the HTML page and practical notes for the HTML Basics lab.
+This laboratory introduces the fundamentals of HTML and the process of creating a basic webpage. It covers HTML document structure, headings, paragraphs, tables and the use of browser Developer Tools.
 
-## Files
-- `index.html` – webpage containing a title, headings, paragraphs and a table.
-- `HTML_PRACTICAL_NOTES.md` – instructions for opening and inspecting the page.
-- `Evidence/` – save genuine screenshots from your own practical work here.
+## 2. Activities Completed
 
-## Open the page
-1. Open this folder in Visual Studio Code.
-2. Open `index.html`.
-3. Double-click `index.html` in File Explorer to open it in your browser.
-4. Check that the page title, student details, headings, paragraphs and table are visible.
+The following activities are covered in this laboratory:
 
-## Suggested evidence screenshots
-- `01-html-page-in-browser.png` – webpage displayed in your browser.
-- `02-html-source-in-vscode.png` – HTML source displayed in Visual Studio Code.
-- `03-browser-inspect-element.png` – Developer Tools showing an inspected or temporarily changed element, if required by your lab sheet.
+- Created an HTML file named `index.html`.
+- Added the standard HTML document structure.
+- Used headings and paragraphs to organise webpage content.
+- Created a table containing student names, courses and grades.
+- Opened the webpage in a web browser.
+- Used Developer Tools to inspect HTML elements.
+- Explored how changes to webpage elements affect the displayed content.
 
-Use screenshots captured from your own computer. Do not use fabricated evidence. The table data is illustrative sample data, not actual student results.
+## 3. Files Included
+
+| File | Description |
+|---|---|
+| `index.html` | Main HTML webpage |
+| `Lab02_01_HTML_Browser.png` | Screenshot of the webpage in a browser |
+| `Lab02_02_HTML_Source_Inspect.png` | Screenshot showing HTML inspection |
+
+## 4. HTML Concepts
+
+- **HTML:** Defines the structure of a webpage.
+- **Headings:** Organise page titles and sections.
+- **Paragraphs:** Display blocks of text.
+- **Tables:** Present information in rows and columns.
+- **Developer Tools:** Help inspect and troubleshoot webpage elements.
+
+## 5. Reflection
+
+This laboratory helped me understand how HTML is used to create and organise webpage content. I learned how to use different HTML elements, display information in a table and inspect webpage elements using browser Developer Tools. It also helped me understand the difference between the original HTML source and temporary changes made through the browser inspector.
+
+## 6. Evidence
+
+Screenshots demonstrating the webpage output and HTML inspection are included in the `evidence` folder.
