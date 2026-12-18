@@ -1,46 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HTML Basics - Nirajan Sah</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 2 - HTML Basics</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f4f6f8;
+            color: #222;
+        }
+
+        h1 {
+            color: #17365d;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #17365d;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+    </style>
 </head>
 <body>
-  <header>
-    <h1>HTML Basics Practical</h1>
-    <p><strong>Student:</strong> Nirajan Sah</p>
-    <p><strong>Module:</strong> Software Development 2 (SD2)</p>
-    <p><strong>University:</strong> University of Roehampton</p>
-  </header>
 
-  <main>
-    <section>
-      <h2>Introduction</h2>
-      <p>This webpage demonstrates basic HTML structure, headings, paragraphs and a table.</p>
-    </section>
+    <h1>Software Development 2</h1>
 
-    <section>
-      <h2>Student Results</h2>
-      <p>The following is illustrative sample data for demonstrating an HTML table.</p>
-      <table border="1">
-        <caption>Sample Student Course Results</caption>
+    <h2>Lab 2 - HTML Basics</h2>
+
+    <p>
+        My name is Nirajan Sah. This webpage was created
+        as part of the HTML Basics laboratory activity
+        at the University of Roehampton.
+    </p>
+
+    <h2>Student Information</h2>
+
+    <p>The following table demonstrates how HTML
+       can be used to organise information.</p>
+
+    <table>
         <thead>
-          <tr><th scope="col">Student Name</th><th scope="col">Course</th><th scope="col">Grade</th></tr>
+            <tr>
+                <th>Student Name</th>
+                <th>Course</th>
+                <th>Grade</th>
+            </tr>
         </thead>
         <tbody>
-          <tr><td>Alex Morgan</td><td>Web Development</td><td>A</td></tr>
-          <tr><td>Jamie Taylor</td><td>Database Systems</td><td>B</td></tr>
-          <tr><td>Sam Patel</td><td>Software Engineering</td><td>A</td></tr>
+            <tr>
+                <td>Nirajan Sah</td>
+                <td>Software Development 2</td>
+                <td>A</td>
+            </tr>
+            <tr>
+                <td>Student 2</td>
+                <td>Web Development</td>
+                <td>B</td>
+            </tr>
+            <tr>
+                <td>Student 3</td>
+                <td>Computer Science</td>
+                <td>A</td>
+            </tr>
         </tbody>
-      </table>
-    </section>
+    </table>
 
-    <section>
-      <h2>What I am learning</h2>
-      <p>HTML elements describe the structure and meaning of web content. Headings organise information, paragraphs contain text, and tables show information in rows and columns.</p>
-    </section>
-  </main>
+    <h2>Learning Objectives</h2>
 
-  <footer><p>HTML Basics Practical - Nirajan Sah</p></footer>
+    <p>
+        This activity demonstrates HTML headings,
+        paragraphs, tables and webpage inspection
+        using browser Developer Tools.
+    </p>
+
 </body>
 </html>
