@@ -1,58 +1,122 @@
-# sd2
-# Software Development 2 – Software Engineering Practical Assessment
+# Software Development 2 (SD2)
 
-This repository contains my practical work for the University of Roehampton Software Engineering assessment (CMP-N204-0).
+## Student Information
 
-## Repository contents
+- **Student Name:** Nirajan Sah
+- **University:** University of Roehampton
+- **Module:** Software Development 2 (SD2)
+- **GitHub Username:** nirajansah2060-a11y
+- **Repository:** sd2
+- **Branch:** main
 
-| Folder / file | Purpose |
-|---|---|
-| `Lab01-Git-Basics/` | Git and GitHub version-control exercises and evidence |
-| `Lab02-HTML-Basics/` | HTML practical files and browser evidence |
-| `Lab03-FullStack/` | Full-stack development environment work and evidence |
-| `Lab04-Routing-Exercises/` | Express routing exercises and evidence |
-| `Lab05-Scenario/` | Scenario work and evidence, to be completed from the official lab sheet |
-| `Evidence/` | Assessment screenshots, organised by lab |
-| `README.md` | Project overview and repository guide |
-| `.gitignore` | Files and local settings excluded from version control |
+## 1. Introduction
 
-## Practical work
+This repository contains the practical laboratory activities completed for the Software Development 2 module. The work covers version control, HTML development, full-stack development environment setup, request routing and the Scenario task.
 
-The practical work follows the university classroom lab sequence:
+The repository is organised into separate folders to make the source code, instructions and practical evidence easy to locate.
 
-1. Git Basics
-2. HTML Basics
-3. Setting up a Full Stack Development Environment
-4. Routing Requests
-5. Scenario
+## 2. Laboratory Activities
 
-Each section will contain the relevant source files, notes and genuine screenshots captured while completing the exercises.
+### Lab 1 – Git Basics
 
-## Tools
+This laboratory covers the fundamentals of Git and GitHub, including:
 
-The tools used will be recorded after installation and verification. The practical instructions refer to Git, GitHub, Visual Studio Code, a web browser, Node.js, Docker Desktop with WSL 2, Express, MySQL and phpMyAdmin.
+- Creating a GitHub repository.
+- Installing and configuring Git.
+- Cloning a repository.
+- Creating and editing files.
+- Staging and committing changes.
+- Pushing changes to GitHub.
+- Understanding branches and remote repositories.
 
-## Full-stack scaffold
+**Folder:** `Lab01-Git-Basics/`
 
-For the Full Stack and Routing exercises, use the university scaffold specified in the lab instructions:
+### Lab 2 – HTML Basics
 
-https://github.com/lisahas/node-web-app-scaffolding
+This laboratory focuses on creating a basic webpage using HTML.
 
-Follow the lab sheet and preserve the scaffold's required structure.
+Activities include:
 
-## Evidence and completion status
+- Creating an HTML document.
+- Using headings and paragraphs.
+- Creating a student information table.
+- Viewing the webpage in a browser.
+- Inspecting HTML elements using Developer Tools.
 
-This repository is a working assessment repository. Practical tasks should only be marked complete after they have been performed and checked. Screenshots must be genuine captures of the student's own work.
+**Folder:** `Lab02-HTML-Basics/`
 
-## Security
+### Lab 3 – Setting Up a Full Stack Development Environment
 
-- Never commit `.env` files containing passwords or other secrets.
-- Never commit GitHub passwords, access tokens, API keys or database credentials.
-- Do not commit dependency folders such as `node_modules/`.
-- Use a safe example configuration file where the lab requires one.
+This laboratory covers the setup of the development environment.
 
-## Student details
+Activities include:
 
-- Student name: [Enter your full name]
-- Module: CMP-N204-0 – Software Engineering
-- GitHub repository: [Add repository URL after creation]
+- Installing Docker Desktop.
+- Installing Node.js and npm.
+- Testing Docker using the hello-world image.
+- Setting up the supplied application scaffold.
+- Installing project dependencies.
+- Starting services using Docker Compose.
+- Testing the application and database interface.
+
+**Folder:** `Lab03-FullStack-Environment/`
+
+### Lab 4 – Routing Requests
+
+This laboratory explores request handling and routing using Node.js and Express.
+
+Activities include:
+
+- Creating a personalised homepage.
+- Implementing fixed routes.
+- Implementing dynamic routes.
+- Logging request URLs.
+- Retrieving database records through routes.
+
+**Folder:** `Lab04-Routing-Requests/`
+
+### Lab 5 – Scenario
+
+This laboratory contains the implementation of the Scenario task provided in the assessment materials.
+
+The folder includes the relevant source code, supporting files, instructions and practical evidence.
+
+**Folder:** `Lab05-Scenario/`
+
+## 3. Repository Structure
+
+```text
+sd2/
+├── README.md
+├── .gitignore
+├── Lab01-Git-Basics/
+├── Lab02-HTML-Basics/
+├── Lab03-FullStack-Environment/
+├── Lab04-Routing-Requests/
+└── Lab05-Scenario/
+```
+
+Each laboratory folder contains its relevant files and supporting documentation.
+
+## 4. Technologies and Tools
+
+The practical activities use the following technologies and tools, where applicable:
+
+- Git and GitHub
+- HTML
+- Visual Studio Code
+- Node.js
+- npm
+- Express.js
+- Docker Desktop
+- Docker Compose
+- MySQL and phpMyAdmin
+- Web browser Developer Tools
+
+## 5. Practical Evidence
+
+Screenshots are organised within the relevant laboratory folders to demonstrate the practical activities and application outputs.
+
+## 6. Repository Purpose
+
+This repository provides an organised record of the practical work completed for Software Development 2. It supports the assessment submission and makes the individual laboratory activities easier to review.
