@@ -1,0 +1,12 @@
+# Example environment configuration
+# Use the exact variable names from the supplied lab scaffold.
+
+# Application configuration
+APP_PORT=3000
+
+# Database configuration
+DB_HOST=localhost
+DB_PORT=3306
+DB_NAME=your_database_name
+DB_USER=your_database_user
+DB_PASSWORD=replace_with_local_password
