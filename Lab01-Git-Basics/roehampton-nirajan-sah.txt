@@ -1,1 +1,6 @@
 Nirajan Sah
+University of Roehampton
+Software Development 2 (SD2)
+Lab 1 – Git Basics
+
+This file was created as part of the Git Basics laboratory activity.
