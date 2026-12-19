@@ -2,7 +2,7 @@
 
 ## Student Information
 
-- **Student Name:** Nirajan Sah
+- **Student Name:** Nirajan Sah Teli
 - **University:** University of Roehampton
 - **Module:** Software Development 2 (SD2)
 - **GitHub Username:** nirajansah2060-a11y
